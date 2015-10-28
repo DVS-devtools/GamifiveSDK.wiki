@@ -1,6 +1,5 @@
 Welcome to the GamifiveSDK wiki!
 
-<!DOCTYPE html>
 <html>
 <body>
 
