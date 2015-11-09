@@ -1,10 +1,7 @@
+Welcome to the GamifiveSDK wiki! Here you can find some Frequently Asked Questions (FAQs) about the sdk.
 
-Welcome to the GamifiveSDK wiki!
+## would it be possible to store arbitrary piece of data as JSON string object?
 
-<button onclick="myFunction()">Click me</button>
+Not yet, but this improvement is already in our to-do list. We're going to implement this feature as soon as possible so you can store all the data you need to let the player retrieve his progress among different devices.
 
-<script>
-function myFunction() {
-    type="text/javascript" src="https://buongiorno.atlassian.net/s/7fac9e18b7cae9354f46c426efe92310-T/en_US-ew0gb0-ren-on/70107/46e1e62c33653a4f21d75189258f5edf/2.0.7/_/download/batch/com.atlassian.jira.collector.plugin.jira-issue-collector-plugin:issuecollector/com.atlassian.jira.collector.plugin.jira-issue-collector-plugin:issuecollector.js?locale=en-US&collectorId=c9acc78f">
-}
-</script>
+
