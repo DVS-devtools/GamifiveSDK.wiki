@@ -7,9 +7,10 @@ GamifiveSDK can be initialized in two different modes, normal and lite.
 ***Sessions in Normal mode***
 
 In Normal mode, sessions must be managed like this:
+
 1. on game load, call GamifiveSDK.init (warning: this has nothing to do with starting a session, but you can't start a session if you didn't call init before)
 
-2.when the player clicks on "play" button and the game actually starts: call GamifiveSDK.startSession
+2. when the player clicks on "play" button and the game actually starts: call GamifiveSDK.startSession
 
 3. when the game stops (i.e. player dies, or he completes the game): call GamifiveSDK.endSession. This will show the GameOver screen and from there the player will be able to share the game on Facebook or restart playing.
 
