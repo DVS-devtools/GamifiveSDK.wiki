@@ -25,7 +25,7 @@ For level-based games, in Lite mode, sessions must be managed like this:
 
 3. the player selects a level
 
-4. when the level begins: call GamifiveSDK.startSession;
+4. when the level begins: call GamifiveSDK.startSession
 
 5. when the level ends: call GamifiveSDK.endSession
 
