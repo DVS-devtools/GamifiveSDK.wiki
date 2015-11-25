@@ -26,7 +26,9 @@ For level-based games, in Lite mode, sessions must be managed like this:
 
 1. on game load, call GamifiveSDK.init (warning: this has nothing to do with starting a session, but you can't start a session if you didn't call init before)
 
-2. get the last level reached by the player, i.e: var lastLevel = GamifiveSDK.getConfig().user.level;
+2. get the last level reached by the player, i.e: 
+
+`var lastLevel = GamifiveSDK.getConfig().user.level;`
 
 3. the player selects a level
 
