@@ -5,10 +5,11 @@ GamifiveSDK can be initialized in two different modes, normal and lite.
 
 ***
 
+## Normal modde
 
 **Normal mode** (or non-lite mode) shows a Game Over screen at the end of each session: it is therefore recommended for one-level based games. The Game Over screen allows the player to share the game on Facebook, add the game to his/her favourites and play again.
 
-***Sessions in Normal mode***
+### Sessions in Normal mode
 
 In Normal mode, sessions must be managed like this:
 
@@ -21,10 +22,11 @@ In Normal mode, sessions must be managed like this:
 
 ***
 
+## Lite mode
 
 **Lite mode** is recommended for level-based games in which you don't want to interrupt the game experience between one level and another. You can therefore end a session without showing the Game Over screen so the game's flow won't be interrupted.
 
-***Sessions in Lite mode for level-based games***
+### Sessions in Lite mode for level-based games
 
 For level-based games, in Lite mode, sessions must be managed like this:
 1. on game load, call GamifiveSDK.init (warning: this has nothing to do with starting a session, but you can't start a session if you didn't call init before)
