@@ -5,7 +5,7 @@ GamifiveSDK can be initialized in two different modes, normal and lite.
 
 ***
 
-## Normal modde
+## Normal mode
 
 **Normal mode** (or non-lite mode) shows a Game Over screen at the end of each session: it is therefore recommended for one-level based games. The Game Over screen allows the player to share the game on Facebook, add the game to his/her favourites and play again.
 
