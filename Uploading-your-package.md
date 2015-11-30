@@ -6,4 +6,4 @@ In case some bugs showed up, the technical support team will help you finding a 
 
 You can contact the support team at sdk.support@buongiorno.com for support requests and for giving us any feedback about GamifiveSDK integration.
 
-**Important: everytime you upload a _minified_ version of your game _while the code isn't stable_, a programmer cries. Please don't send us minified code if your code needs to be debugged, it will make it more difficult or impossible to understand where the problem is.**
+**Important: please don't send us minified code if your game isn't stable and needs to be debugged, it will make it more difficult or impossible to understand where the problem is.**
