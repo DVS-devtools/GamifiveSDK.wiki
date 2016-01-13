@@ -10,20 +10,17 @@ Saving the data locally is a synchronous operation so all you have to do is
 
 1. define an object which holds the player's data
 
-`var playerProgress = { `
+`var playerProgress = { 
 
-    `level1: { `
-
-        `unlocked: true, `
-
-        `stars: 3`
-
-    `}, `
-    `level2: {`
-        `unlocked: false, `
-        `stars: 0`
-    `} `
-`};`
+    level1: { 
+        unlocked: true, 
+        stars: 3
+    }, 
+    level2: {
+        unlocked: false, 
+        stars: 0
+    } 
+};`
 
 2. save the object 
 
