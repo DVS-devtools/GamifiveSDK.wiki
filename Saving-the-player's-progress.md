@@ -2,8 +2,6 @@
 
 At the moment, localStorage is used for this purpose, but in the next version of the SDK this data will be saved via our API, so the player will be able to retrieve his progress cross-device.
 
-We will refer to the first case with the term "local" and to the second case with "remote".
-
 # Local save & load
 
 Saving the data locally is a synchronous operation so all you have to do is
@@ -30,4 +28,6 @@ GamifiveSDK.saveUserData(playerProgress);
 var myProgress = GamifiveSDK.loadUserData();
 
 
-# Remote save & load - NOT IMPLEMENTED YET
+# Remote save & load 
+
+## NOT IMPLEMENTED YET
