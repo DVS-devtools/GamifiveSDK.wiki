@@ -9,6 +9,7 @@ We will refer to the first case with the term "local" and to the second case wit
 Saving the data locally is a synchronous operation so all you have to do is
 
 `// define an object which holds the player's data
+
 var playerProgress = { 
     level1: { 
         unlocked: true, 
@@ -20,11 +21,13 @@ var playerProgress = {
     } 
 };`
 
-`// save the object`
-`GamifiveSDK.saveUserData(playerProgress); `
+`// save the object
 
-`// retrieve it synchronously `
-`var myProgress = GamifiveSDK.loadUserData();`
+GamifiveSDK.saveUserData(playerProgress); `
+
+`// retrieve it synchronously 
+
+var myProgress = GamifiveSDK.loadUserData();`
 
 
 # Remote save & load - NOT IMPLEMENTED YET
