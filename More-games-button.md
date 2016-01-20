@@ -10,5 +10,9 @@ GamifiveSDK also allows you to use an existing button inside the game's canvas a
 
 
 In the image below you can see both the default more games button (circle shape with spaceship) and an one internal to the game:
+
+
 ![more games buttons](http://s2.motime.com/js/wl/webstore_html5game/gfsdk/manual/wiki/moregames.jpg)
 
+
+The default more-games button gets hidden when a session starts and it's shown again when the session ends. This is to prevent it from covering some clickable area of the screen. If you want the more-games button to be shown on your pause screen, simply call GamifiveSDK.showMoreGamesButton when the game gets paused (and remember to call GamifiveSDK.hideMoreGamesButton when the game is resumed!).
