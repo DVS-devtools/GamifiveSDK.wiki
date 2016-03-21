@@ -3,31 +3,31 @@
 These objects are saved via an API to our backend, so you can save and retrieve the player's progress cross-browser or even cross-device.
 
 
-// define an object which holds the player's data
+`// define an object which holds the player's data`
 
-var playerProgress = { 
-    level1: { 
-        unlocked: true, 
-        stars: 3
-    }, 
-    level2: {
-        unlocked: false, 
-        stars: 0
-    } 
-};
+`var playerProgress = { `
+    `level1: { `
+        `unlocked: true, `
+        `stars: 3`
+    `}, `
+    `level2: {`
+        `unlocked: false, `
+        `stars: 0`
+    `} `
+`};`
 
-// save the object
+`// save the object`
 
-GamifiveSDK.saveUserData(playerProgress); 
+`GamifiveSDK.saveUserData(playerProgress); `
 
-// retrieve it synchronously
+`// retrieve it synchronously`
 
-var myProgress = GamifiveSDK.loadUserData();
+`var myProgress = GamifiveSDK.loadUserData();`
 
-WARNING: if you use GamifiveSDK.loadUserData like a synchronous function, a cached value will be returned. 
+**WARNING: if you use GamifiveSDK.loadUserData like a synchronous function, a cached value will be returned. **
 
 If you want to have a "fresh" value from the API, you must call it like an asynchronous function, passing a callback that takes as input parameter the value returned by the API:
 
-var myProgress = GamifiveSDK.loadUserData(function(data){ 
-myProgress = data; // here is the "fresh" value from the API
-});
+`var myProgress = GamifiveSDK.loadUserData(function(data){ `
+`myProgress = data; // here is the "fresh" value from the API`
+`});`
