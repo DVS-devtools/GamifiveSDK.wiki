@@ -1,10 +1,7 @@
 `GamifiveSDK` allows you to save and load a JavaScript object in order to keep track of the player's progress.
 
-At the moment, localStorage is used for this purpose, but in the next version of the SDK this data will be saved via our API, so the player will be able to retrieve his progress cross-device.
+These objects are saved via an API to our backend, so you can save and retrieve the player's progress cross-browser or even cross-device.
 
-# Local save & load
-
-Saving the data locally is a synchronous operation so all you have to do is
 
 // define an object which holds the player's data
 
@@ -23,11 +20,14 @@ var playerProgress = {
 
 GamifiveSDK.saveUserData(playerProgress); 
 
-// retrieve it synchronously 
+// retrieve it synchronously
 
 var myProgress = GamifiveSDK.loadUserData();
 
+WARNING: if you use GamifiveSDK.loadUserData like a synchronous function, a cached value will be returned. 
 
-# Remote save & load 
+If you want to have a "fresh" value from the API, you must call it like an asynchronous function, passing a callback that takes as input parameter the value returned by the API:
 
-## NOT IMPLEMENTED YET
+var myProgress = GamifiveSDK.loadUserData(function(data){ 
+myProgress = data; // here is the "fresh" value from the API
+});
