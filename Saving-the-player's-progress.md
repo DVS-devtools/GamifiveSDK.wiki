@@ -31,3 +31,5 @@ If you want to have a "fresh" value from the API, you must call it like an async
 `var myProgress = GamifiveSDK.loadUserData(function(data){ `
 `myProgress = data; // here is the "fresh" value from the API`
 `});`
+
+Please note that our API won't be available in debug mode, so the asynchronous call with the callback won't be testable in debug mode.
