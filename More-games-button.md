@@ -27,7 +27,7 @@ MoreGamesButton should not be visible during the game session:
 
 ![more games buttons](https://raw.githubusercontent.com/BuongiornoMIP/GamifiveSDK/master/manual/image/samples/screenshot/MGBDeskPlay.png)
 
-This is how MoreGamesButton should be places in a mobile device. This MoreGamesButton is not in conflict with the games button:
+This is how MoreGamesButton should be placed in a mobile device. This MoreGamesButton is not in conflict with the games button:
 
 ![more games buttons](https://raw.githubusercontent.com/BuongiornoMIP/GamifiveSDK/master/manual/image/samples/screenshot/MGBMobileHome.png)
 
