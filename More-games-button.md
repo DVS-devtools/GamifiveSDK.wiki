@@ -20,13 +20,17 @@ The default more-games button gets hidden when a session starts and it's shown a
 **Here you can find some examples of where MoreGamesButton should be placed in the game**
 
 First of all MoreGamesButton should be visible and not in conflict with the game's interface:
+
 ![more games buttons](https://raw.githubusercontent.com/BuongiornoMIP/GamifiveSDK/master/manual/image/samples/screenshot/MGBDesk.png)
 
 MoreGamesButton should not be visible during the game session:
+
 ![more games buttons](https://raw.githubusercontent.com/BuongiornoMIP/GamifiveSDK/master/manual/image/samples/screenshot/MGBDeskPlay.png)
 
 This is how MoreGamesButton should be places in a mobile device. This MoreGamesButton is not in conflict with the games button:
+
 ![more games buttons](https://raw.githubusercontent.com/BuongiornoMIP/GamifiveSDK/master/manual/image/samples/screenshot/MGBMobileHome.png)
 
 The MoreGamesButton is hidden during the game session also in a mobile device:
+
 ![more games buttons](https://raw.githubusercontent.com/BuongiornoMIP/GamifiveSDK/master/manual/image/samples/screenshot/MGBMobilePlay.png)
