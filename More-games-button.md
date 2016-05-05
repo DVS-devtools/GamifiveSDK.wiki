@@ -33,6 +33,6 @@ The default more-games button gets hidden when a session starts and it's shown a
 
 ![more games buttons](https://raw.githubusercontent.com/BuongiornoMIP/GamifiveSDK/master/manual/image/samples/screenshot/MGBMobileHome.png)
 
-- MoreGamesButton is hidden during the game session also in a mobile device:
+- MoreGamesButton is hidden during the game session also in mobile devices:
 
 ![more games buttons](https://raw.githubusercontent.com/BuongiornoMIP/GamifiveSDK/master/manual/image/samples/screenshot/MGBMobilePlay.png)
