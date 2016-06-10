@@ -1,6 +1,6 @@
 Once GamifiveSDK got correctly integrated into your game, you can **submit** your package to our QA team.
 
-Go to [**this page**](http://www2.giochissimo.it/utility/gamifivesdk-support/upload.html), click on "Open card" and fill all the fields. You will be notified whether your game has passed all the tests or some problems occurred.
+Go to [**this page**](http://www.giochissimo.it/utility/gamifivesdk-support/upload.html), click on "Open card" and fill all the fields. You will be notified whether your game has passed all the tests or some problems occurred.
 
 In case some bugs showed up, the technical support team will help you finding a solution for a correct integration.
 
