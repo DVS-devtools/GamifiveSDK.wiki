@@ -8,8 +8,8 @@ These objects are saved via an API to our backend and also on local. So if a sav
 ```javascript
 var playerProgress = { 
     level1: { 
-        `unlocked: true, 
-        `stars: 3`
+        unlocked: true, 
+        stars: 3
     }, 
     level2: {
         unlocked: false, 
