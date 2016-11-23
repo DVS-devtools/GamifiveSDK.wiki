@@ -9,12 +9,13 @@ Since some of the features implemented into GamifiveSDK depend on Gamifive's env
 
 ### Debug (while testing in local)
 ```javascript
-    <script src="static.newton.pm/js/v2.2.3/newton.min.js"></script> 
+    <script src="http://static.newton.pm/js/v2.2.3/newton.min.js"></script> 
     <script src="http://s.motime.com/js/wl/webstore_html5game/gfsdk/2.x.x/debug/gfsdk.js"></script>
 ```
 
-### Prod (Before sending us the package)
+### Prod (Before sending us the package) without newton
 ```javascript 
+    --- <script src="http://static.newton.pm/js/v2.2.3/newton.min.js"></script> ---
     <script src="http://s.motime.com/js/wl/webstore_html5game/gfsdk/2.x.x/dist/gfsdk.js"></script>
 ```
 
