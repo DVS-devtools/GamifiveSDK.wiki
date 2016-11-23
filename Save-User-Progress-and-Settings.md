@@ -1,4 +1,4 @@
-# Save User Progress and Settings
+
 GamifiveSDK allows you to save and load a JavaScript object in order to keep track of the player's progress or settings.
 So for example if a user reach level 2 on desktop and after a while he plays on mobile, he will continue from level 2.
 
