@@ -15,7 +15,7 @@ Since some of the features implemented into GamifiveSDK depend on Gamifive's env
 
 ### Prod (Before sending us the package) **without Newton script**
 ```javascript 
-    <script src="http://s.motime.com/js/wl/webstore_html5game/gfsdk/2.x.x/dist/gfsdk.js"></script>
+    <script id="gfsdk" src="http://s.motime.com/js/wl/webstore_html5game/gfsdk/dist/gfsdk.min.js"></script>
 ```
 
 2. Serve statically the game folder with appsworld.gamifive-app.com as origin
